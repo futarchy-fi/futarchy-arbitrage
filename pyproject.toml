@@ -9,24 +9,54 @@ description = "Futarchy arbitrage bot for Gnosis Chain"
 readme = "README.md"
 requires-python = ">=3.9"
 dependencies = [
-    "web3==6.11.1",
-    "eth-account==0.11.3",
-    "eth-utils",
-    "eth-keys",
-    "requests",
-    "python-dotenv",
-    "supabase",
-    "tabulate",
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+"web3>=7.0.0",
+"eth-account>=0.13.0",
+"eth-utils>=4.0.0",
+"eth-keys>=0.5.0",
+"requests",
+"python-dotenv",
+"supabase",
+"tabulate",
+=======
+=======
+>>>>>>> Stashed changes
+  "web3==6.11.1",
+  "eth-account==0.11.3",
+  "eth-utils",
+  "eth-keys",
+  "requests",
+  "python-dotenv",
+  "supabase",
+  "tabulate",
+<<<<<<< Updated upstream
+>>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
 ]
 
 [project.optional-dependencies]
-dev = [
-    "pytest",
-    "black",
-    "isort",
-    "mypy",
-    "flake8",
-]
+dev = ["pytest", "black", "isort", "mypy", "flake8"]
+<<<<<<< Updated upstream
+<<<<<<< Updated upstream
+
+[project.scripts]
+# Build & Indexing Tools
+futarchy-index = "scripts.index_artifacts:main"
+futarchy-compile = "scripts.compile_all:main"
+
+# Deployment Tools
+futarchy-deploy-v5 = "scripts.deploy_executor_v5:main"
+futarchy-deploy-prediction = "scripts.deploy_prediction_arb_v1:main"
+futarchy-deploy-solver = "scripts.deploy_institutional_solver:main"
+
+# Verification Tools
+futarchy-verify = "scripts.verify_contract:main"
+=======
+>>>>>>> Stashed changes
+=======
+>>>>>>> Stashed changes
 
 [tool.black]
 line-length = 120
